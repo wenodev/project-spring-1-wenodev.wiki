@@ -1,0 +1,1 @@
+[숨터디 ERD 보러가기](https://www.erdcloud.com/d/gzPbHWJDZbXQHDMG2)
